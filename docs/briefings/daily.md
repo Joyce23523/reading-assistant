@@ -4,16 +4,17 @@ Daily briefings are generated automatically and later consolidated into weekly r
 
 ## Recent Daily Briefings
 
+- [2026-12-21](daily/2026-12-21.md)
 - [2026-12-20](daily/2026-12-20.md)
 - [2026-12-19](daily/2026-12-19.md)
 - [2026-12-18](daily/2026-12-18.md)
 - [2026-12-17](daily/2026-12-17.md)
 - [2026-12-16](daily/2026-12-16.md)
 - [2026-12-14](daily/2026-12-14.md)
-- [2026-12-13](daily/2026-12-13.md)
 
 ## Archive
 
+- [2026-12-13](daily/2026-12-13.md)
 - [2026-12-12](daily/2026-12-12.md)
 - [2026-12-11](daily/2026-12-11.md)
 - [2026-12-10](daily/2026-12-10.md)
